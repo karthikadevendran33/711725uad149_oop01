@@ -6,13 +6,22 @@ class Book:
     def __init__(self, title, author, copies=1):
         self.title = title
         self.author = author
-        self.copies = copies
+        self._copies = copies
     def borrow(self):
-        if self.copies > 0:
-            self.copies = self.copies - 1
+        if self._copies > 0:
+            self._copies = self._copies - 1
             return True
         return False
     def give_back(self):
-        self.copies = self.copies + 1
+        self._copies = self._copies + 1
+    @property
+    def available(self):
+        return self._copies
+
     def describe(self):
-        return self.title + " by " + self.author + " (" + str(self.copies) + " available)"
+        return self.title + " by " + self.author + " (" + str(self._copies) + " available)"
+
+    @classmethod
+    def from_line(cls, line):
+        title, author, copies = line.split(";")
+        return cls(title, author, int(copies))
