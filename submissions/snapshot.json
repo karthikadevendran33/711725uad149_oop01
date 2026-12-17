@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:51:44Z",
+  "generated_at": "2026-12-17T09:59:43Z",
   "installation_id": "1e25c551-d0a7-4506-8d9d-68d83c06b09b",
   "integrity_flags": [],
-  "log_head_hash": "2351e01b4201de65f302bb3c30d7426ad7a90d3973b156f41b07747fdc14412f",
-  "log_head_seq": 127,
-  "previous_commit": "549a4a8388ca5a7d28ae2619e5d6e2c675c16c7c",
-  "previous_snapshot_hash": "aea0e77aa698d2d366b27971ca094948a37a2daa9e72af93491b0a6f6ecbc4ae",
+  "log_head_hash": "b5af26b4eed35acfc0917f93a03d062c8c6a8413807a92e5f4cd0f48a5466050",
+  "log_head_seq": 133,
+  "previous_commit": "0615053e0fdf4b35930ddf46e93e3e130efc3900",
+  "previous_snapshot_hash": "541478b97e567742cc28349fb6b5e4cd1196fc50b68f4a96b70dfb94caa3f812",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "d9617d06-0e75-4b4d-bbd8-8cbe58e9aedf",
+  "snapshot_id": "b6017b7c-6be7-4471-8d9d-16ce18158485",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-17T07:46:19Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-17T09:58:36Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -622,15 +626,21 @@
           },
           {
             "activity_id": "m5-library-step5",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 4,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m5-linked-list",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m5-match-dunders",
@@ -696,7 +706,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 10,
+        "activities_passed": 12,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m5-dunder-methods"
@@ -812,7 +822,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 382
+    "xp_total": 394
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -831,6 +841,7 @@
     "work/m4-polymorphism-abstraction/m4-shapes.py",
     "work/m5-dunder-methods/m5-countdown.py",
     "work/m5-dunder-methods/m5-fix-hash.py",
+    "work/m5-dunder-methods/m5-linked-list.py",
     "work/m5-dunder-methods/m5-playlist.py",
     "work/m5-dunder-methods/m5-vector.py"
   ]
