@@ -4,6 +4,16 @@ from book import Book
 class EBook(Book):
     def __init__(self, title, author, size_mb):
         # let Book set up title, author and copies, then store size_mb
+        super().__init__(title, author, copies=1)
+        self.size_mb = size_mb
+
+    def borrow(self):
+        return True
+
+    def give_back(self):
         pass
+
+    def describe(self):
+        return self.title + " by " + self.author + " (e-book, " + str(self.size_mb) + " MB)"
 
     # override borrow, give_back and describe
